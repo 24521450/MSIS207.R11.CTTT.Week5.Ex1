@@ -1,0 +1,26 @@
+{
+  "name": "msis207-week5-ex1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "api": "node --env-file-if-exists=.env backend/index.js",
+    "build": "vite build",
+    "seed": "node --env-file-if-exists=.env backend/seed.js",
+    "migrate:likes": "node --env-file-if-exists=.env backend/migrate-likes.js",
+    "test": "node --env-file-if-exists=.env --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.24.10",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
